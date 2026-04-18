@@ -1,20 +1,60 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Cyber Threat Analysis Dashboard
 
-# Run and deploy your AI Studio app
+A frontend dashboard built to visualize cyber threats in a clean and structured interface.
 
-This contains everything you need to run your app locally.
+## 🚀 Features
+- Clean and modern dashboard UI
+- Structured layout for threat monitoring
+- Responsive design
 
-View your app in AI Studio: https://ai.studio/apps/70b7c284-8ecb-417a-bb9e-442893c5cd90
+## 🛠️ Tech Stack
+- React (Vite)
+- JavaScript / TypeScript
+- Tailwind CSS (if used)
 
-## Run Locally
+## 📷 Preview
+# Cyber Threat Analysis Dashboard
 
-**Prerequisites:**  Node.js
+A frontend dashboard built to visualize cyber threats in a clean and structured interface.
+
+## 🚀 Features
+- Clean and modern dashboard UI
+- Structured layout for threat monitoring
+- Responsive design
+
+## 🛠️ Tech Stack
+- React (Vite)
+- JavaScript / TypeScript
+- Tailwind CSS (if used)
+
+## 📷 Preview
+<img width="1920" height="1020" alt="git cybe rthreat analysis dashboard preview" src="https://github.com/user-attachments/assets/e7891527-2b61-4a8d-9e99-4955277c8de8" />
+## FIGMA DESIGN MANUAL
+<img width="2932" height="1043" alt="cyber thrat analysis figma look" src="https://github.com/user-attachments/assets/6495ca31-4438-4014-bbd1-3ac1e40d1358" />
 
 
-1. Install dependencies:
+## ⚡ Run Locally
+1. Install dependencies  
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+
+2. Run the app  
    `npm run dev`
+
+## 📌 Note
+This project currently focuses on frontend UI. Backend and real-time data integration will be added in future updates.
+
+## 👤 Author
+ANKITA HALDAR
+
+## ⚡ Run Locally
+1. Install dependencies  
+   `npm install`
+
+2. Run the app  
+   `npm run dev`
+
+## 📌 Note
+This project currently focuses on frontend UI. Backend and real-time data integration will be added in future updates.
+
+## 👤 Author
+ANKITA HALDAR
