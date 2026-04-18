@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyber-orange: #ff6600;
+  --color-cyber-bg: #0a0a0a;
+  --color-cyber-card: #151619;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-cyber-bg text-white font-sans overflow-hidden;
+  }
+}
+
+@layer components {
+  .cyber-glow {
+    text-shadow: 0 0 10px rgba(255, 102, 0, 0.5), 0 0 20px rgba(255, 102, 0, 0.3);
+  }
+
+  .cyber-border {
+    @apply border border-cyber-orange/20;
+  }
+
+  .cyber-card {
+    @apply bg-cyber-card/80 backdrop-blur-md border border-white/5 rounded-lg p-4;
+  }
+
+  .cyber-gradient-bg {
+    background: radial-gradient(circle at 50% 50%, rgba(255, 102, 0, 0.05) 0%, transparent 70%);
+  }
+}
+
+/* Custom scrollbar for activity logs */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 102, 0, 0.2);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 102, 0, 0.4);
+}
